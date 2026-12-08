@@ -177,7 +177,7 @@ There are also implementation risks. Overfitting is limited by strict walk-forwa
 
 ## Code and reproducibility
 
-The code repository and a Google Colab notebook are submitted with this manuscript. src/run_all.py re-runs the whole pipeline from the raw SEC downloads, and the README maps every table and figure to the script that produces it. Fixed random seeds and frozen copies of the Yahoo prices and fund data mean a re-run reproduces every number reported here; the notebook explains each step and re-runs part of the pipeline live.
+All code, data and results are on GitHub (https://github.com/seanwinters03-ops/bdc-capstone), with a Google Colab notebook that clones the repository and runs with one click: a quick mode shows every result and re-checks four scripts live, and a core mode re-runs the loan models, fund roll-up, trading test and text models in about an hour. src/run_all.py re-runs the whole pipeline from the raw SEC downloads, and the README maps every table and figure to the script that produces it. Fixed random seeds and frozen copies of the Yahoo prices and fund data mean a re-run reproduces every number reported here.
 
 ## Acknowledgement of generative AI use
 
