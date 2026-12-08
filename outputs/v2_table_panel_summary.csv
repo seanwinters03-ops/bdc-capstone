@@ -1,0 +1,20 @@
+measure,value
+loan-quarters (debt positions),255858
+BDCs,188
+quarter ends,2022-09-30 to 2026-06-30
+share at listed BDCs,0.38043758647374715
+followed to the next quarter (labelled),0.6289738839512542
+"not followed: last quarter of the BDC, no next filing yet",0.12215369462748868
+"not followed: borrower still in next filing, description changed",0.15955725441455806
+"not followed: borrower gone from next filing (repaid, sold, written off)",0.08931516700669903
+already below 90% of cost: followed loans,0.07711523165639292
+already below 90% of cost: lost loans (next filing exists),0.0890445379734908
+descriptions with a maturity month,0.46317097765166615
+loan-quarters with at least one other holder,0.38810199407483836
+median number of other holders (when any),2.0
+shared borrowers per quarter (median),1326.5
+shared loans valued within 5 points of peers,0.9091330224876384
+markdown target: rows,148008
+markdown target: events,3132
+PIK target: rows,129777
+PIK target: events,1770

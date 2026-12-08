@@ -1,0 +1,10 @@
+# versions used for the results in the paper
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+matplotlib==3.11.2
+yfinance==1.8.0
+shap==0.54.1
+requests==2.34.2
+torch==2.15.0
+transformers==5.24.1

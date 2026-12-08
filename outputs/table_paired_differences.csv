@@ -1,0 +1,49 @@
+target,model,vs,metric,diff,lo,hi,share_draws_positive
+y_mkt,Random forest (all features),Base rate,AUC,0.179,0.0745,0.2629,0.9995
+y_mkt,Random forest (all features),Base rate,AP,0.1223,0.0483,0.208,0.9995
+y_mkt,Random forest (all features),Persistence (last NAV change),AUC,0.0724,-0.0114,0.1623,0.9545
+y_mkt,Random forest (all features),Persistence (last NAV change),AP,0.0383,-0.0354,0.1024,0.873
+y_mkt,Random forest (all features),Price-to-NAV discount,AUC,0.1131,0.0149,0.1913,0.987
+y_mkt,Random forest (all features),Price-to-NAV discount,AP,0.0437,-0.0641,0.1152,0.817
+y_mkt,Random forest (all features),Momentum (3m excess return),AUC,0.1881,0.086,0.2981,1.0
+y_mkt,Random forest (all features),Momentum (3m excess return),AP,0.1168,0.0291,0.1945,0.9925
+y_mkt,Random forest (all features),Simple logit (4 vars),AUC,0.0774,0.0031,0.1612,0.977
+y_mkt,Random forest (all features),Simple logit (4 vars),AP,0.0574,-0.0165,0.1195,0.946
+y_mkt,Random forest (all features),Logit-L2 (all features),AUC,0.0514,-0.0069,0.1323,0.9605
+y_mkt,Random forest (all features),Logit-L2 (all features),AP,-0.0263,-0.0852,0.0416,0.2765
+y_mkt,Random forest (all features),Gradient boosting (all features),AUC,0.0245,-0.0352,0.0902,0.788
+y_mkt,Random forest (all features),Gradient boosting (all features),AP,0.0036,-0.0519,0.0583,0.6275
+y_mkt,Random forest (all features),Logit-L2 (no loan data),AUC,0.0635,-0.0107,0.1418,0.9525
+y_mkt,Random forest (all features),Logit-L2 (no loan data),AP,0.0178,-0.0655,0.0922,0.6785
+y_mkt,Random forest (all features),Random forest (no loan data),AUC,-0.0025,-0.0276,0.0248,0.4355
+y_mkt,Random forest (all features),Random forest (no loan data),AP,-0.0117,-0.0428,0.0251,0.296
+y_mkt,Random forest (all features),Gradient boosting (no loan data),AUC,0.0521,0.0009,0.1057,0.9775
+y_mkt,Random forest (all features),Gradient boosting (no loan data),AP,0.0349,-0.0157,0.0807,0.9375
+y_mkt,Logit-L2 (all features),Logit-L2 (no loan data),AUC,0.0121,-0.0845,0.0927,0.594
+y_mkt,Logit-L2 (all features),Logit-L2 (no loan data),AP,0.0442,-0.0422,0.12,0.834
+y_mkt,Gradient boosting (all features),Gradient boosting (no loan data),AUC,0.0276,-0.0254,0.0814,0.8525
+y_mkt,Gradient boosting (all features),Gradient boosting (no loan data),AP,0.0314,-0.0003,0.0638,0.9735
+y_nav,Random forest (all features),Base rate,AUC,0.4192,0.3284,0.5086,1.0
+y_nav,Random forest (all features),Base rate,AP,0.3111,0.2047,0.4293,1.0
+y_nav,Random forest (all features),Persistence (last NAV change),AUC,0.2634,0.1677,0.3902,1.0
+y_nav,Random forest (all features),Persistence (last NAV change),AP,0.1763,0.0896,0.257,0.9995
+y_nav,Random forest (all features),Price-to-NAV discount,AUC,0.1942,0.0756,0.3374,1.0
+y_nav,Random forest (all features),Price-to-NAV discount,AP,0.1359,0.0115,0.2528,0.988
+y_nav,Random forest (all features),Momentum (3m excess return),AUC,0.2615,0.1623,0.3703,1.0
+y_nav,Random forest (all features),Momentum (3m excess return),AP,0.1656,0.0216,0.2939,0.989
+y_nav,Random forest (all features),Simple logit (4 vars),AUC,0.1163,0.0476,0.202,0.9995
+y_nav,Random forest (all features),Simple logit (4 vars),AP,0.1356,0.0156,0.2649,0.983
+y_nav,Random forest (all features),Logit-L2 (all features),AUC,0.0425,0.0105,0.0813,0.996
+y_nav,Random forest (all features),Logit-L2 (all features),AP,0.042,-0.0331,0.1128,0.8655
+y_nav,Random forest (all features),Gradient boosting (all features),AUC,0.0801,0.0336,0.1486,1.0
+y_nav,Random forest (all features),Gradient boosting (all features),AP,0.0785,0.0321,0.1301,0.9985
+y_nav,Random forest (all features),Logit-L2 (no loan data),AUC,0.0637,0.02,0.1224,0.999
+y_nav,Random forest (all features),Logit-L2 (no loan data),AP,0.1185,-0.0126,0.2284,0.968
+y_nav,Random forest (all features),Random forest (no loan data),AUC,0.0021,-0.0118,0.0271,0.5635
+y_nav,Random forest (all features),Random forest (no loan data),AP,-0.0236,-0.0798,0.0308,0.1815
+y_nav,Random forest (all features),Gradient boosting (no loan data),AUC,0.0784,0.0387,0.1365,1.0
+y_nav,Random forest (all features),Gradient boosting (no loan data),AP,0.1004,0.0487,0.1443,1.0
+y_nav,Logit-L2 (all features),Logit-L2 (no loan data),AUC,0.0212,-0.0287,0.0773,0.8105
+y_nav,Logit-L2 (all features),Logit-L2 (no loan data),AP,0.0765,-0.0331,0.1739,0.9305
+y_nav,Gradient boosting (all features),Gradient boosting (no loan data),AUC,-0.0017,-0.0637,0.0467,0.499
+y_nav,Gradient boosting (all features),Gradient boosting (no loan data),AP,0.0219,-0.0294,0.0607,0.774

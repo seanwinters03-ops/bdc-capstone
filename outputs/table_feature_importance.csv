@@ -1,0 +1,85 @@
+target,feature,label,mean_abs_shap,direction,group
+y_nav,nav_chg_1q,"NAV/share change, last quarter",0.00631,-1.0,fund
+y_nav,nav_chg_4q,"NAV/share change, last year",0.06881,-1.0,fund
+y_nav,nii_yield,Net investment income / NAV,0.01275,1.0,fund
+y_nav,leverage,Liabilities / net assets,0.00214,1.0,fund
+y_nav,log_size,Size (log net assets),0.0197,-1.0,fund
+y_nav,late_filer,Latest quarter not yet filed,0.00115,1.0,fund
+y_nav,p_nav,Price-to-NAV premium/discount,0.00466,-1.0,market
+y_nav,ret_3m,"Stock return, 3m",0.00216,-1.0,market
+y_nav,exret_3m,"Return vs BIZD, 3m",0.0021,-1.0,market
+y_nav,ret_12m,"Stock return, 12m",0.00935,-1.0,market
+y_nav,vol_3m,"Volatility, 3m",0.00358,1.0,market
+y_nav,hyg_3m,"High-yield ETF return, 3m",0.00099,-1.0,market
+y_nav,bizd_3m,"BIZD return, 3m",0.00154,1.0,market
+y_nav,vix,VIX,0.00425,-1.0,market
+y_nav,tbill,3m T-bill yield,0.00096,1.0,market
+y_nav,tbill_chg_1y,"T-bill change, 1y",0.00163,1.0,market
+y_nav,below80,Loans marked < 80% of cost,0.0113,1.0,loan
+y_nav,below90,Loans marked < 90% of cost,0.01528,1.0,loan
+y_nav,port_mark,Portfolio fair value / cost,0.00281,-1.0,loan
+y_nav,mark_disp,Dispersion of loan marks,0.00719,1.0,loan
+y_nav,pik_share,Loans paying PIK,0.00076,1.0,loan
+y_nav,top10_conc,Top-10 concentration,0.00336,1.0,loan
+y_nav,d_below80,Change in loans < 80%,0.00098,1.0,loan
+y_nav,d_below90,Change in loans < 90%,0.00105,-1.0,loan
+y_nav,d_port_mark,Change in fair value / cost,0.00167,1.0,loan
+y_nav,log_npos,Number of positions (log),0.00298,-1.0,loan
+y_nav,missingindicator_nav_chg_1q,missingindicator_nav_chg_1q,0.00162,1.0,market
+y_nav,missingindicator_nav_chg_4q,missingindicator_nav_chg_4q,0.0,,market
+y_nav,missingindicator_leverage,missingindicator_leverage,0.0,,market
+y_nav,missingindicator_ret_3m,missingindicator_ret_3m,0.0,,market
+y_nav,missingindicator_exret_3m,missingindicator_exret_3m,0.0,,market
+y_nav,missingindicator_ret_12m,missingindicator_ret_12m,0.0,,market
+y_nav,missingindicator_below80,missingindicator_below80,0.00027,1.0,market
+y_nav,missingindicator_below90,missingindicator_below90,0.00028,1.0,market
+y_nav,missingindicator_port_mark,missingindicator_port_mark,0.0002,1.0,market
+y_nav,missingindicator_mark_disp,missingindicator_mark_disp,0.00031,1.0,market
+y_nav,missingindicator_pik_share,missingindicator_pik_share,0.00015,-1.0,market
+y_nav,missingindicator_top10_conc,missingindicator_top10_conc,0.00048,1.0,market
+y_nav,missingindicator_d_below80,missingindicator_d_below80,0.00133,1.0,market
+y_nav,missingindicator_d_below90,missingindicator_d_below90,0.00153,1.0,market
+y_nav,missingindicator_d_port_mark,missingindicator_d_port_mark,0.00113,1.0,market
+y_nav,missingindicator_log_npos,missingindicator_log_npos,0.00024,1.0,market
+y_mkt,nav_chg_1q,"NAV/share change, last quarter",0.02053,-1.0,fund
+y_mkt,nav_chg_4q,"NAV/share change, last year",0.02292,-1.0,fund
+y_mkt,nii_yield,Net investment income / NAV,0.00474,1.0,fund
+y_mkt,leverage,Liabilities / net assets,0.01004,1.0,fund
+y_mkt,log_size,Size (log net assets),0.01625,-1.0,fund
+y_mkt,late_filer,Latest quarter not yet filed,0.00847,1.0,fund
+y_mkt,p_nav,Price-to-NAV premium/discount,0.00447,-1.0,market
+y_mkt,ret_3m,"Stock return, 3m",0.00344,1.0,market
+y_mkt,exret_3m,"Return vs BIZD, 3m",0.00426,1.0,market
+y_mkt,ret_12m,"Stock return, 12m",0.00523,1.0,market
+y_mkt,vol_3m,"Volatility, 3m",0.00434,1.0,market
+y_mkt,hyg_3m,"High-yield ETF return, 3m",0.00293,1.0,market
+y_mkt,bizd_3m,"BIZD return, 3m",0.00219,1.0,market
+y_mkt,vix,VIX,0.0007,1.0,market
+y_mkt,tbill,3m T-bill yield,0.01347,-1.0,market
+y_mkt,tbill_chg_1y,"T-bill change, 1y",0.00161,-1.0,market
+y_mkt,below80,Loans marked < 80% of cost,0.01112,1.0,loan
+y_mkt,below90,Loans marked < 90% of cost,0.00924,1.0,loan
+y_mkt,port_mark,Portfolio fair value / cost,0.00157,-1.0,loan
+y_mkt,mark_disp,Dispersion of loan marks,0.0011,1.0,loan
+y_mkt,pik_share,Loans paying PIK,0.00157,1.0,loan
+y_mkt,top10_conc,Top-10 concentration,0.00401,1.0,loan
+y_mkt,d_below80,Change in loans < 80%,0.00212,-1.0,loan
+y_mkt,d_below90,Change in loans < 90%,0.00127,-1.0,loan
+y_mkt,d_port_mark,Change in fair value / cost,0.00297,1.0,loan
+y_mkt,log_npos,Number of positions (log),0.00473,-1.0,loan
+y_mkt,missingindicator_nav_chg_1q,missingindicator_nav_chg_1q,0.00016,1.0,market
+y_mkt,missingindicator_nav_chg_4q,missingindicator_nav_chg_4q,0.0,,market
+y_mkt,missingindicator_leverage,missingindicator_leverage,0.0,,market
+y_mkt,missingindicator_ret_3m,missingindicator_ret_3m,0.0,,market
+y_mkt,missingindicator_exret_3m,missingindicator_exret_3m,0.0,,market
+y_mkt,missingindicator_ret_12m,missingindicator_ret_12m,2e-05,1.0,market
+y_mkt,missingindicator_below80,missingindicator_below80,0.00013,1.0,market
+y_mkt,missingindicator_below90,missingindicator_below90,0.00017,1.0,market
+y_mkt,missingindicator_port_mark,missingindicator_port_mark,0.00034,1.0,market
+y_mkt,missingindicator_mark_disp,missingindicator_mark_disp,0.00016,1.0,market
+y_mkt,missingindicator_pik_share,missingindicator_pik_share,0.00127,1.0,market
+y_mkt,missingindicator_top10_conc,missingindicator_top10_conc,0.00035,1.0,market
+y_mkt,missingindicator_d_below80,missingindicator_d_below80,0.00019,1.0,market
+y_mkt,missingindicator_d_below90,missingindicator_d_below90,0.00024,1.0,market
+y_mkt,missingindicator_d_port_mark,missingindicator_d_port_mark,0.00021,1.0,market
+y_mkt,missingindicator_log_npos,missingindicator_log_npos,0.00024,1.0,market

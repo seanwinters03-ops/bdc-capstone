@@ -1,0 +1,4 @@
+version,loan_quarters,share_with_peer,median_peers,shared_borrowers_per_qtr,agree_within_5pts,md_rate_peer_cut,md_rate_no_peer_cut,n_peer_cut
+old matching,255858,0.38810199407483836,2.0,1326.5,0.9091330224876384,0.09660574412532637,0.020371938064938967,1532.0
+better matching,255858,0.4174424876298572,2.0,1372.5,0.9072898526300021,0.09748083242059145,0.020207686308847873,1826.0
+only the newly matched loans,7507,,,,0.8942320500865859,,,

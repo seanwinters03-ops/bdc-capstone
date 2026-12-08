@@ -1,0 +1,12 @@
+strategy,ann_return,ann_vol,sharpe,max_drawdown,total_return,turnover,cost_drag
+"Equal weight, all BDCs",-0.081,0.1636,-0.6962,-0.2638,-0.1899,0.1612,0.0032
+Avoid riskiest 20%: Random forest (all features),-0.0465,0.1685,-0.4521,-0.2098,-0.1118,0.2335,0.0047
+Avoid riskiest 20%: Random forest (no loan data),-0.036,0.1679,-0.3893,-0.2095,-0.0873,0.2668,0.0053
+Avoid riskiest 20%: Logit-L2 (all features),-0.0441,0.1666,-0.4448,-0.2172,-0.1064,0.3021,0.006
+Avoid riskiest 20%: Gradient boosting (all features),-0.0545,0.1705,-0.4944,-0.2233,-0.1303,0.3299,0.0066
+Avoid riskiest 20%: Simple logit (4 vars),-0.0648,0.1678,-0.5704,-0.2449,-0.1537,0.3466,0.0069
+Avoid riskiest 20%: Price-to-NAV discount,-0.0774,0.1655,-0.6628,-0.2505,-0.1819,0.3979,0.008
+Avoid riskiest 20%: Persistence (last NAV change),-0.0542,0.1682,-0.5016,-0.2413,-0.1297,0.3567,0.0071
+Avoid riskiest 20%: Momentum (3m excess return),-0.0727,0.1637,-0.6409,-0.2637,-0.1716,0.4502,0.009
+Long safest / short riskiest 20%: Random forest (all features),0.2395,0.1205,1.487,-0.0836,0.7074,1.4438,0.0289
+BIZD ETF (buy and hold),-0.0261,0.1803,-0.2938,-0.2256,-0.0637,0.0,0.0

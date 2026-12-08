@@ -1,0 +1,27 @@
+,y_nav=0,y_nav=1,y_mkt=0,y_mkt=1,missing_share
+"NAV/share change, last quarter",-0.0066,-0.0336,-0.0074,-0.0263,0.073
+"NAV/share change, last year",-0.0272,-0.1428,-0.0337,-0.0954,0.006
+Net investment income / NAV,0.1159,0.1208,0.1163,0.1164,0.0
+Liabilities / net assets,1.2302,1.4043,1.2384,1.3583,0.0075
+Size (log net assets),20.6284,19.6715,20.5867,19.9364,0.0
+Latest quarter not yet filed,0.2226,0.32,0.2083,0.4366,0.0
+Price-to-NAV premium/discount,-0.065,-0.2112,-0.0711,-0.1816,0.0
+"Stock return, 3m",0.0178,-0.0304,0.013,0.0076,0.0089
+"Return vs BIZD, 3m",-0.0025,-0.0482,-0.0066,-0.0194,0.0089
+"Stock return, 12m",0.0554,-0.1038,0.0428,-0.0218,0.0358
+"Volatility, 3m",0.2233,0.3124,0.2291,0.2737,0.0
+"High-yield ETF return, 3m",0.0192,0.0179,0.0188,0.0205,0.0
+"BIZD return, 3m",0.0206,0.0178,0.0198,0.027,0.0
+VIX,17.0379,17.5572,17.0897,17.0979,0.0
+3m T-bill yield,4.6575,4.5151,4.6656,4.4051,0.0
+"T-bill change, 1y",0.5613,0.4375,0.5873,0.1677,0.0
+Loans marked < 80% of cost,0.0784,0.1807,0.0828,0.1476,0.2459
+Loans marked < 90% of cost,0.1223,0.2558,0.1278,0.2153,0.2459
+Portfolio fair value / cost,0.9859,0.9489,0.9836,0.9668,0.2459
+Dispersion of loan marks,0.1831,0.2714,0.1877,0.2364,0.2459
+Loans paying PIK,0.1596,0.1848,0.1596,0.1859,0.3398
+Top-10 concentration,0.2631,0.3413,0.2658,0.3283,0.2459
+Change in loans < 80%,0.0019,0.0094,0.0026,0.0036,0.3383
+Change in loans < 90%,0.0025,0.0135,0.0032,0.0083,0.3383
+Change in fair value / cost,0.0001,0.0003,-0.0,0.0012,0.3383
+Number of positions (log),5.5203,4.9953,5.5069,5.0546,0.2459

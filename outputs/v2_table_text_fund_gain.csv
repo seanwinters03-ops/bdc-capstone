@@ -1,0 +1,10 @@
+target,with_text,without_text,auc_gain,lo,hi
+y_nav,Loan roll-up + text (logit),Loan roll-up (logit),0.06837628865979373,-0.026116410186199434,0.1521849025596235
+y_nav,Logit-L2 (v1 + peer + text),Logit-L2 (v1 + peer),0.009072164948453643,-0.051860933060575036,0.06269044657257555
+y_nav,Random forest (v1 + peer + text),Random forest (v1 + peer),0.004381443298968946,-0.01797928840661426,0.03191853168308032
+y_mkt,Loan roll-up + text (logit),Loan roll-up (logit),-0.011045690061234126,-0.0920941573313773,0.06954695477823826
+y_mkt,Logit-L2 (v1 + peer + text),Logit-L2 (v1 + peer),-0.08445595854922283,-0.16373683895668825,-0.014420509028914725
+y_mkt,Random forest (v1 + peer + text),Random forest (v1 + peer),-0.007913330193123014,-0.03688214831196212,0.02303782335766547
+y_disc,Loan roll-up + text (logit),Loan roll-up (logit),-0.0054916985951468655,-0.03191442266514114,0.0185365397468284
+y_disc,Logit-L2 (v1 + peer + text),Logit-L2 (v1 + peer),-0.0382574145026251,-0.06400739732436396,-0.011920945796765515
+y_disc,Random forest (v1 + peer + text),Random forest (v1 + peer),0.005108556832694733,-0.013073774830568827,0.02337840826190452

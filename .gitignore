@@ -1,0 +1,9 @@
+# Large SEC downloads are re-created by s00_download.py
+data/raw/*_bdc.zip
+data/raw/companyfacts/
+data/raw/company_tickers_exchange.json
+__pycache__/
+*.pyc
+data/raw/text/
+saved_copy/
+.ipynb_checkpoints/
