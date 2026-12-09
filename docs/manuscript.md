@@ -181,7 +181,7 @@ All code, data and results are on GitHub (https://github.com/seanwinters03-ops/b
 
 ## Acknowledgement of generative AI use
 
-I acknowledge the use of Claude (Anthropic, https://claude.ai) to help write and document the Python code, to draft and edit the text of this manuscript, and to prepare the presentation and Colab notebook. The prompts used include requests to build and check each step of the data pipeline and models, to explain the code and results in plain language, to rewrite sections more simply, and to review the work against the course rubric. The output was used as code and draft text that I reviewed, ran and edited. I chose the topic and research design, checked the code and every result, and I am responsible for the content.
+I acknowledge the use of Claude (Anthropic, https://claude.ai) to help write and document the Python code, to draft and edit the text of this manuscript, and to prepare the presentation and Colab notebook. The prompts used include requests to build and check each step of the data pipeline and models, and to review the work against the course rubric, as well as questions to extend the analysis: whether stress can be modelled at the level of individual loans instead of funds; whether the differences between how BDCs value the same loan predict later markdowns; whether hard credit events, such as a switch to payment-in-kind, non-accrual or a mark below 90% of cost, can be predicted; and whether the text of 10-Q and 10-K filings and earnings calls, read with a language model, adds information. The output was used as code and draft text that I reviewed, ran and edited. I chose the topic and research design, checked the code and every result, and I am responsible for the content.
 
 ## References
 
